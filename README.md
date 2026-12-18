@@ -12,7 +12,6 @@
 
 <br/><br/>
 
-<img src="./ascii.svg" width="560" alt="ASCII portrait" />
 
 </div>
 
@@ -20,16 +19,25 @@
 
 ## 🖥️ `~/whoami`
 
-```ansi
-┌──────────────────────────────────────────────┐
-│  name      : Sandeepa Sineth                 │
-│  role      : Student · Developer             │
-│  focus     : Data Science · ML · AI          │
-│  also into : Networking · Cyber Security     │
-│  mission   : Collaborate on Data Science & ML│
-│  status    : ● online                        │
-└──────────────────────────────────────────────┘
-```
+<table align= 'center'>
+  <tr>
+    <td>
+      <pre>
+      ┌──────────────────────────────────────────────┐
+      │  name      : Sandeepa Sineth                 │
+      │  role      : Student · Developer             │
+      │  focus     : Data Science · ML · AI          │
+      │  also into : Networking · Cyber Security     │
+      │  mission   : Collaborate on Data Science & ML│
+      │  status    : ● online                        │
+      └──────────────────────────────────────────────┘
+      </pre>
+    </td>
+    <td width="45%" align="right" valign="middle">
+      <img src="./ascii.svg" height="530" alt="ASCII portrait" />
+    </td>
+  </tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:ec4899,100:22d3ee&height=2" width="100%" />
 
